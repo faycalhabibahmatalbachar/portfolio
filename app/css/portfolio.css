@@ -1,0 +1,116 @@
+/* Page d'accueil uniquement : tout est préfixé par .shell pour ne pas toucher CV Studio. */
+.shell {
+  --bg: #fbfbf9;
+  --text: #3d434d;
+  --strong: #111418;
+  --muted: #636a75;
+  --line: #e3e3de;
+  --card: #ffffff;
+  --accent: #0b5cad;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 0 24px;
+}
+@media (prefers-color-scheme: dark) {
+  .shell {
+    --bg: #0e1116;
+    --text: #b4bcc8;
+    --strong: #f1f4f8;
+    --muted: #8b95a3;
+    --line: #232a34;
+    --card: #141920;
+    --accent: #6db3ff;
+  }
+}
+.shell *, .shell *::before, .shell *::after { box-sizing: border-box; }
+.shell h1, .shell h2, .shell h3, .shell p, .shell ul, .shell ol, .shell dl, .shell dd { margin: 0; padding: 0; }
+.shell ul, .shell ol { list-style: none; }
+.shell a { color: inherit; text-underline-offset: 3px; }
+.shell a:hover { color: var(--accent); }
+.shell a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.shell h1, .shell h2, .shell h3 { color: var(--strong); line-height: 1.25; font-weight: 700; }
+.shell .skip { position: absolute; left: -999px; }
+.shell .skip:focus { left: 12px; top: 12px; background: var(--card); padding: 8px 12px; z-index: 10; }
+
+.shell .side { padding: 48px 0 8px; }
+.shell .photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; display: block; }
+.shell h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); letter-spacing: -0.02em; }
+.shell .role { color: var(--strong); margin-top: 8px; font-size: 1.05rem; }
+.shell .where, .shell .meta, .shell .period, .shell .org { color: var(--muted); font-size: 0.9rem; }
+.shell nav { display: none; }
+.shell .actions { margin-top: 24px; }
+.shell .button {
+  display: inline-block; background: var(--strong); color: var(--bg);
+  border: 1px solid var(--strong); border-radius: 8px; padding: 10px 16px;
+  font-weight: 600; font-size: 0.9rem; text-decoration: none;
+}
+.shell .button:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.shell .button.ghost { background: transparent; color: var(--strong); }
+.shell .button.ghost:hover { color: var(--accent); }
+.shell .links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 18px; font-size: 0.92rem; }
+.shell .links a { display: inline-block; padding: 4px 0; }
+
+.shell section { padding: 48px 0 0; scroll-margin-top: 24px; }
+.shell section > h2, .shell .sub {
+  font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.14em;
+  padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 24px;
+}
+.shell .sub { margin-top: 48px; }
+.shell section p + p { margin-top: 14px; }
+.shell .headline { color: var(--strong); font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.4; letter-spacing: -0.01em; margin-bottom: 16px; }
+
+.shell .case { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.shell .case + .case { margin-top: 20px; }
+.shell .case-head h3 { font-size: 1.3rem; }
+.shell .case-head h3 a { text-decoration: none; }
+.shell .summary { color: var(--strong); margin-top: 12px; }
+.shell .case dt { color: var(--muted); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 18px; }
+.shell .case dd { margin-top: 4px; }
+.shell .case dd ul { list-style: disc; padding-left: 18px; }
+.shell .note { margin-top: 16px; color: var(--strong); font-weight: 600; }
+.shell .stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.shell .stack li { border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font-size: 0.8rem; }
+
+.shell .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.shell .grid li { border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.shell .grid li p + p { margin-top: 0; }
+.shell .grid h3 { font-size: 1.05rem; }
+.shell .grid h3 a { text-decoration: none; }
+.shell .grid li p:last-child { margin-top: auto; }
+
+.shell .timeline li { display: grid; gap: 4px; }
+.shell .timeline li + li { margin-top: 28px; }
+.shell .timeline h3 { font-size: 1.02rem; }
+
+.shell .skills > div { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.shell .skills > div:first-child { padding-top: 0; }
+.shell .skills dt { color: var(--strong); font-weight: 600; }
+
+.shell .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; overflow-wrap: anywhere; }
+.shell footer { padding: 64px 0 40px; color: var(--muted); font-size: 0.85rem; }
+
+@media (min-width: 640px) {
+  .shell .timeline li { grid-template-columns: 140px 1fr; gap: 20px; }
+  .shell .skills > div { grid-template-columns: 160px 1fr; gap: 20px; }
+}
+
+@media (min-width: 1024px) {
+  .shell { display: grid; grid-template-columns: 300px minmax(0, 680px); justify-content: center; column-gap: 80px; }
+  .shell .side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 64px 0 48px; overflow-y: auto; }
+  .shell nav { display: block; margin-top: 36px; }
+  .shell nav a { display: inline-block; padding: 5px 0; text-decoration: none; font-size: 0.92rem; }
+  .shell main { padding-top: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.shell) { scroll-behavior: smooth; }
+}
+@media print {
+  .shell .side { position: static; height: auto; }
+  .shell nav, .shell .actions { display: none; }
+}
+body:has(.shell) { background: #fbfbf9; }
+@media (prefers-color-scheme: dark) {
+  body:has(.shell) { background: #0e1116; }
+}

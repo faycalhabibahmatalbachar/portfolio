@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Fond sombre par défaut : CV Studio est conçu pour lui. La page d'accueil a le sien (portfolio.css). */
+body {
+  color: #fff;
+  background-color: #050b18;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}

@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build:
-    name: Static export and SEO smoke test
+    name: Static export and site check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,13 +18,6 @@ jobs:
         with:
           node-version: '20'
           cache: npm
-      - name: Install dependencies
-        run: npm ci
-      - name: Build static site
-        run: npm run build
-      - name: Smoke test generated pages
-        run: |
-          test -s out/index.html
-          test -s out/robots.txt
-          test -s out/sitemap.xml
-          grep -q 'Faycal Habib Ahmat' out/index.html
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check
