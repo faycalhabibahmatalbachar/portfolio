@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
 2:I[97367,["/_next/static/chunks/42879de7b8087bc9.js"],"OutletBoundary"]
 3:"$Sreact.suspense"
-0:{"buildId":"6XotbglWtJP4q7kHoNXvj","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"shell","children":["$","main",null,{"children":["$","section",null,{"children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":["This page does not exist. ",["$","a",null,{"href":"/","children":"Back to the portfolio"}]]}]]}]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"eAP7frIJOUMWSAeVkavWn","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"shell","children":["$","main",null,{"children":["$","section",null,{"children":[["$","h1",null,{"children":"404"}],["$","p",null,{"children":["This page does not exist. ",["$","a",null,{"href":"/","children":"Back to the portfolio"}]]}]]}]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
 4:null
