@@ -16,6 +16,14 @@ export const profile = {
 export const content = {
   en: {
     lang: 'en',
+    hero: {
+      badge: 'Open to positions, research programmes and remote work',
+      title: ['I build software', 'that works in', 'Chad.'],
+      lead: 'Software engineer and founder of Toumaï AI. I take products from architecture to production: AI assistants, messaging, mobile money and school tools.',
+      primary: 'See my work',
+      facts: [['2023', 'building software for clients'], ['3', 'languages in Toumaï AI: French, Arabic, English'], ['19/20', 'final-year internship at Moov Africa'], ['18/18', 'acceptance tests on a SaaS built by Toumaï Code']],
+      contactTitle: 'Let’s build something that lasts.',
+    },
     title: 'Faycal Habib Ahmat · Software engineer (full stack and AI)',
     description:
       "Software engineer in N'Djamena, Chad. Founder of Toumaï AI and Toumaï Code, co-founder of 235SMS. Web, mobile and LLM systems in production.",
@@ -26,7 +34,7 @@ export const content = {
     location: "N'Djamena, Chad · open to remote work",
     nav: { about: 'About', work: 'Work', more: 'More projects', experience: 'Experience', skills: 'Skills', contact: 'Contact' },
     cv: 'Download CV (PDF, French)',
-    headline: 'I build software used in Chad: AI assistants, messaging, mobile money and school tools.',
+    headline: 'I work on the whole chain: database, API, web and mobile interface, deployment.',
     about: [
       'I hold a degree in Computer Engineering (software engineering track) and I build web and mobile applications, and since 2026 systems based on large language models.',
       'I founded Toumaï AI and co-founded 235SMS. Before that I worked on Moov Money, the electronic money service of Moov Africa Tchad. I now want to go deeper into artificial intelligence, machine learning first.',
@@ -34,7 +42,7 @@ export const content = {
     labels: { problem: 'Problem', built: 'What I built', decisions: 'Engineering choices', visit: 'Visit', code: 'Source code', private: 'Private source code' },
     featured: [
       {
-        name: 'Toumaï AI',
+        name: 'Toumaï AI', image: '/shots/toumai.webp', accent: '#e8704a',
         role: 'Founder · 2026',
         href: 'https://toumaiai.com/',
         summary: 'A conversational assistant in French, Arabic and English for Chad and French-speaking Africa.',
@@ -44,7 +52,7 @@ export const content = {
         stack: ['TypeScript', 'Next.js', 'Python', 'FastAPI', 'Flutter', 'PostgreSQL', 'Redis'],
       },
       {
-        name: 'Toumaï Code',
+        name: 'Toumaï Code', image: '/shots/code.webp', accent: '#ff8a5c',
         role: 'Founder · 2026',
         href: 'https://code.toumaiai.com/',
         summary: 'An autonomous software agent that turns a written request into tested code.',
@@ -54,7 +62,7 @@ export const content = {
         stack: ['Python', 'TypeScript', 'Next.js', 'Cloudflare', 'Northflank', 'GitHub API'],
       },
       {
-        name: 'Moov Money supervision platform',
+        name: 'Moov Money supervision platform', accent: '#ffb020',
         role: 'Software development intern, Moov Africa Tchad · Aug to Dec 2025',
         summary: 'Web and mobile platform to run the Moov Money electronic money service in Chad.',
         problem: 'Supervisors needed to see where distributors are and be alerted on their phones.',
@@ -64,7 +72,7 @@ export const content = {
         note: 'Final-year internship graded 19/20.',
       },
       {
-        name: '235SMS',
+        name: '235SMS', image: '/shots/sms.webp', accent: '#4c8dff',
         role: 'Co-founder · 2026',
         href: 'https://235sms.pages.dev/',
         summary: 'SMS platform for Chadian businesses: retail, banking, health and education.',
@@ -76,8 +84,8 @@ export const content = {
     ],
     more: [
       { name: 'Kalam', kind: 'Open research', href: 'https://github.com/faycalhabibahmatalbachar/kalam', text: 'A corpus of Chadian Arabic, a language missing from speech recognition systems: collection method and Python tools for reading booklets and audio quality control. Early stage.', stack: 'Python · speech data' },
-      { name: 'Lycée Guergné La Renaissance', kind: 'School management', href: 'https://lycee-guergne-renaissance.vercel.app/', text: 'Administration web app and parent mobile app: students, grades and report cards, attendance, fees, and notifications by push with SMS fallback.', stack: 'Next.js · PostgreSQL · Flutter' },
-      { name: 'Global Business Amdaradir', kind: 'E-commerce and delivery', href: 'https://globalbusinessamdaradir.vercel.app/', text: 'Customer and driver mobile apps with an administration console. Sign-in by WhatsApp code.', stack: 'Flutter · Next.js · Supabase' },
+      { image: '/shots/lycee.webp', name: 'Lycée Guergné La Renaissance', kind: 'School management', href: 'https://lycee-guergne-renaissance.vercel.app/', text: 'Administration web app and parent mobile app: students, grades and report cards, attendance, fees, and notifications by push with SMS fallback.', stack: 'Next.js · PostgreSQL · Flutter' },
+      { image: '/shots/gba.webp', name: 'Global Business Amdaradir', kind: 'E-commerce and delivery', href: 'https://globalbusinessamdaradir.vercel.app/', text: 'Customer and driver mobile apps with an administration console. Sign-in by WhatsApp code.', stack: 'Flutter · Next.js · Supabase' },
       { name: 'Canal+ services', kind: 'Client platform', href: 'https://etshabibetfils.vercel.app/', text: 'Subscriber mobile app, back office and WhatsApp bot for managing Canal+ subscriptions in Chad.', stack: 'Flutter · Python · Next.js' },
     ],
     experience: [
@@ -105,6 +113,14 @@ export const content = {
   },
   fr: {
     lang: 'fr',
+    hero: {
+      badge: 'Ouvert aux postes, programmes de recherche et travail à distance',
+      title: ['Je construis des', 'logiciels qui marchent', 'au Tchad.'],
+      lead: "Ingénieur logiciel et fondateur de Toumaï AI. Je mène des produits de l'architecture à la mise en ligne : assistants IA, messagerie, monnaie électronique et gestion scolaire.",
+      primary: 'Voir mes réalisations',
+      facts: [['2023', 'début des projets pour des clients'], ['3', 'langues dans Toumaï AI : français, arabe, anglais'], ['19/20', 'stage de fin d’études chez Moov Africa'], ['18/18', 'essais d’acceptation d’un SaaS construit par Toumaï Code']],
+      contactTitle: 'Construisons quelque chose de solide.',
+    },
     title: 'Faycal Habib Ahmat · Ingénieur logiciel (full stack et IA)',
     description:
       "Ingénieur logiciel à N'Djamena, Tchad. Fondateur de Toumaï AI et Toumaï Code, cofondateur de 235SMS. Web, mobile et systèmes à base de LLM en production.",
@@ -115,7 +131,7 @@ export const content = {
     location: "N'Djamena, Tchad · ouvert au travail à distance",
     nav: { about: 'Profil', work: 'Réalisations', more: 'Autres projets', experience: 'Parcours', skills: 'Compétences', contact: 'Contact' },
     cv: 'Télécharger le CV (PDF)',
-    headline: "Je construis des logiciels utilisés au Tchad : assistants IA, messagerie, monnaie électronique et gestion scolaire.",
+    headline: "Je travaille sur toute la chaîne : base de données, API, interfaces web et mobile, mise en ligne.",
     about: [
       "Titulaire d'une Licence en Génie Informatique, option Génie Logiciel, je réalise des applications web et mobiles et, depuis 2026, des systèmes à base de grands modèles de langage.",
       "J'ai fondé Toumaï AI et cofondé 235SMS. Auparavant, j'ai travaillé sur Moov Money, la monnaie électronique de Moov Africa Tchad. Je veux maintenant approfondir l'intelligence artificielle, en commençant par l'apprentissage automatique.",
@@ -123,7 +139,7 @@ export const content = {
     labels: { problem: 'Problème', built: 'Ce que j’ai construit', decisions: 'Choix techniques', visit: 'Voir', code: 'Code source', private: 'Code source privé' },
     featured: [
       {
-        name: 'Toumaï AI',
+        name: 'Toumaï AI', image: '/shots/toumai.webp', accent: '#e8704a',
         role: 'Fondateur · 2026',
         href: 'https://toumaiai.com/',
         summary: "Un assistant conversationnel en français, arabe et anglais pour le Tchad et l'Afrique francophone.",
@@ -133,7 +149,7 @@ export const content = {
         stack: ['TypeScript', 'Next.js', 'Python', 'FastAPI', 'Flutter', 'PostgreSQL', 'Redis'],
       },
       {
-        name: 'Toumaï Code',
+        name: 'Toumaï Code', image: '/shots/code.webp', accent: '#ff8a5c',
         role: 'Fondateur · 2026',
         href: 'https://code.toumaiai.com/',
         summary: 'Un agent logiciel autonome qui transforme une demande écrite en code testé.',
@@ -143,7 +159,7 @@ export const content = {
         stack: ['Python', 'TypeScript', 'Next.js', 'Cloudflare', 'Northflank', 'API GitHub'],
       },
       {
-        name: 'Plateforme de pilotage Moov Money',
+        name: 'Plateforme de pilotage Moov Money', accent: '#ffb020',
         role: 'Stagiaire en développement logiciel, Moov Africa Tchad · août à déc. 2025',
         summary: 'Plateforme web et mobile de pilotage de la monnaie électronique Moov Money au Tchad.',
         problem: 'Les superviseurs devaient voir où se trouvent les distributeurs et être alertés sur leur téléphone.',
@@ -153,7 +169,7 @@ export const content = {
         note: "Stage de fin d'études évalué à 19/20.",
       },
       {
-        name: '235SMS',
+        name: '235SMS', image: '/shots/sms.webp', accent: '#4c8dff',
         role: 'Cofondateur · 2026',
         href: 'https://235sms.pages.dev/',
         summary: 'Plateforme SMS pour les entreprises tchadiennes : commerce, banques, santé, éducation.',
@@ -165,8 +181,8 @@ export const content = {
     ],
     more: [
       { name: 'Kalam', kind: 'Recherche ouverte', href: 'https://github.com/faycalhabibahmatalbachar/kalam', text: "Corpus d'arabe tchadien, une langue absente des systèmes de reconnaissance vocale : méthode de collecte et outils Python pour les livrets de lecture et le contrôle qualité audio. Projet à ses débuts.", stack: 'Python · données vocales' },
-      { name: 'Lycée Guergné La Renaissance', kind: 'Gestion scolaire', href: 'https://lycee-guergne-renaissance.vercel.app/', text: "Application web d'administration et application mobile pour les parents : élèves, notes et bulletins, assiduité, finances, notifications push avec relais par SMS.", stack: 'Next.js · PostgreSQL · Flutter' },
-      { name: 'Global Business Amdaradir', kind: 'Commerce et livraison', href: 'https://globalbusinessamdaradir.vercel.app/', text: "Applications mobiles client et livreur avec console d'administration. Connexion par code WhatsApp.", stack: 'Flutter · Next.js · Supabase' },
+      { image: '/shots/lycee.webp', name: 'Lycée Guergné La Renaissance', kind: 'Gestion scolaire', href: 'https://lycee-guergne-renaissance.vercel.app/', text: "Application web d'administration et application mobile pour les parents : élèves, notes et bulletins, assiduité, finances, notifications push avec relais par SMS.", stack: 'Next.js · PostgreSQL · Flutter' },
+      { image: '/shots/gba.webp', name: 'Global Business Amdaradir', kind: 'Commerce et livraison', href: 'https://globalbusinessamdaradir.vercel.app/', text: "Applications mobiles client et livreur avec console d'administration. Connexion par code WhatsApp.", stack: 'Flutter · Next.js · Supabase' },
       { name: 'Services Canal+', kind: 'Plateforme client', href: 'https://etshabibetfils.vercel.app/', text: 'Application mobile abonnés, back-office et bot WhatsApp pour gérer les abonnements Canal+ au Tchad.', stack: 'Flutter · Python · Next.js' },
     ],
     experience: [
